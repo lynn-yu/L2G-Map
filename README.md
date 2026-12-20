@@ -31,7 +31,7 @@
 
 ## Motivation
 <div align=center>
-<img src="https://github.com/lynn-yu/L2G-Map/blob/main/intro.png"  >
+<img src="https://github.com/lynn-yu/L2G-Map/blob/main/intro.png" width="400" height="500"  >
 </div>
 
 ## Framework
