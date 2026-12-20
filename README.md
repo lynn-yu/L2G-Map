@@ -7,18 +7,17 @@
     ·
     <strong>Xinying Hong</strong>
     ·
-     <strong>Fei Teng</strong>
+    <strong>Fei Teng</strong>
     ·
-      <strong>Kang Zeng</strong>
+    <strong>Kang Zeng</strong>
     ·
-      <strong>Hao Shi</strong>
+    <strong>Hao Shi</strong>
     ·
     <a href="https://aee.zust.edu.cn/info/1101/3809.htm"><strong>Beiping Hou</strong></a>
     ·
-    <a href="http://robotics.hnu.edu.cn/info/1176/2960.htm"><strong>Zhiyong Li</strong></a>
+    <a href="http://robotics.hnu.edu.cn/info/1176/2960.htm"><strong>Zhiyong Li†</strong></a>
     ·
     <a href="https://yangkailun.com"><strong>Kailun Yang†</strong></a>
-    
 </p>
 
 <!-- <p align="center">
@@ -45,3 +44,15 @@ Offline high-definition maps provide essential geometric and topological priors 
 ### Update
 2026.12 Init repository.
 
+### 🤝 Publication:
+Please consider referencing this paper if you use the ```code``` from our work.
+Thanks a lot :)
+
+```
+article{li2025l2g-map,
+  title={L2G-Map: Local-to-Global Mapping via Hierarchical Diffusion Refinement and Elliptical Bayesian Fusion},
+  author={Li, Siyu and Hong, Xinying and Teng, Fei and Zeng, Kang and Shi, Hao and Hou, Beiping and Li, Zhiyong and Yang, Kailun},
+  journal={arXiv preprint arXiv:2503.02578},
+  year={2025}
+}
+```
