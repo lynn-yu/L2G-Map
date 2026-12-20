@@ -31,12 +31,12 @@
 
 ## Motivation
 <div align=center>
-<img src="https://github.com/lynn-yu/L2G-Map/blob/main/intro.png" width="300" height="500" >
+<img src="https://github.com/lynn-yu/L2G-Map/blob/main/intro.png"  >
 </div>
 
 ## Framework
 <div align=center>
-<img src="https://github.com/lynn-yu/L2G-Map/blob/main/img1.png" >
+<img src="https://github.com/lynn-yu/L2G-Map/blob/main/framework.png" >
 </div>
 
 ### Abstract
